@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Çerezler ve ziyaret ölçümü — Hüseyin Amca'nın Yeri</title>
+<meta name="description" content="Sitede hangi ölçümün yapıldığı, Google Analytics çerezleri ve çerez seçiminizi nasıl değiştireceğiniz.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo-amca.png" sizes="any">
+<link rel="apple-touch-icon" href="img/logo-amca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+/* ---------- yalnız bu sayfada ---------- */
+[hidden]{display:none!important}
+.krumb{font-size:.82rem;color:var(--muted);padding-top:20px}
+.krumb a{color:var(--brick);font-weight:600}
+.krumb a:hover{text-decoration:underline}
+.krumb i{font-style:normal;margin:0 9px;opacity:.45}
+.sayfa-hero{padding:34px 0 40px}
+.sayfa-hero h1{font-family:var(--font-display);font-size:clamp(2.05rem,4.3vw,3.05rem);font-weight:600;line-height:1.14;letter-spacing:-.015em;margin-bottom:22px}
+.sayfa-hero h1 em{font-style:italic;color:var(--brick)}
+.sayfa-hero p.lead{font-size:1.1rem;color:var(--ink-soft);max-width:38rem}
+.cerez-bolum{padding:0 0 56px}
+.cerez-bolum h2{font-family:var(--font-display);font-size:1.6rem;font-weight:600;line-height:1.2;margin-bottom:16px}
+.metin{max-width:44rem}
+.metin p{color:var(--ink-soft);font-size:1.04rem;margin-bottom:16px}
+.metin p:last-child{margin-bottom:0}
+.metin b{color:var(--ink)}
+.liste{list-style:none;display:grid;gap:11px;max-width:44rem}
+.liste li{padding-left:23px;position:relative;color:var(--ink-soft)}
+.liste li::before{content:"";position:absolute;left:0;top:.63em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.liste li b{color:var(--ink);font-weight:700}
+.cerez-tablo{display:grid;max-width:44rem;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper)}
+.cerez-tablo div{display:grid;grid-template-columns:9rem 1fr;gap:18px;padding:13px 20px;border-bottom:1px solid var(--line);font-size:.96rem;color:var(--ink-soft)}
+.cerez-tablo div:last-child{border-bottom:none}
+.cerez-tablo code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;color:var(--ink);font-weight:600}
+.cerez-durum{font-weight:700;color:var(--ink);margin:22px 0 16px}
+.cerez-durum:empty{display:none}
+@media(max-width:620px){
+  .cerez-tablo div{grid-template-columns:1fr;gap:2px}
+}
+</style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/olcum.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <button class="burger" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobilMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html" aria-label="Hüseyin Amca'nın Yeri — ana sayfa">
+      <span class="brand-mark"><img src="img/logo-amca.png" alt="" width="284" height="340"></span>
+      <span>Hüseyin Amca'nın Yeri<small>Meşhur Kuru Fasulyeci · 1955</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Sayfalar">
+      <a href="menu.html">Menü</a>
+      <a href="kuru-fasulye.html">Kuru Fasulye</a>
+      <a href="bodrum-ev-yemekleri.html">Ev Yemekleri</a>
+      <a href="ulasim.html">Ulaşım</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/905076502833?text=Merhaba%2C%20H%C3%BCseyin%20Amca%27n%C4%B1n%20Yeri%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .7-.1 1.2Z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<div class="drawer" id="mobilMenu">
+  <nav aria-label="Mobil menü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="menu.html">Menü</a>
+    <a href="kuru-fasulye.html">Kuru Fasulye</a>
+    <a href="bodrum-ev-yemekleri.html">Ev Yemekleri</a>
+    <a href="ulasim.html">Ulaşım</a>
+  </nav>
+  <div class="drawer-actions">
+    <a class="d-wa" href="https://wa.me/905076502833?text=Merhaba%2C%20H%C3%BCseyin%20Amca%27n%C4%B1n%20Yeri%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .7-.1 1.2Z"/></svg>WhatsApp'tan yazın</a>
+    <a class="d-map" href="https://share.google/qxEepytfUtP2RpNf0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>Yol Tarifi Al</a>
+    <a class="d-tel" href="tel:+902523582129"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Lokantayı Ara</a>
+  </div>
+</div>
+
+<div class="wrap krumb">
+  <a href="index.html">Ana Sayfa</a><i>›</i>Çerezler
+</div>
+
+<main id="top">
+  <section class="sayfa-hero">
+    <div class="wrap">
+      <h1>Çerezler ve <em>ziyaret ölçümü</em></h1>
+      <p class="lead">Sitemizin kaç kez ziyaret edildiğini iki yolla sayıyoruz. Biri çerez kullanmaz ve her zaman çalışır. Öteki Google Analytics'tir ve yalnız siz kabul ederseniz çalışır.</p>
+    </div>
+  </section>
+
+  <section class="cerez-bolum">
+    <div class="wrap">
+      <h2>Ne ölçüyoruz?</h2>
+      <ul class="liste">
+        <li><b>Ziyaret sayacı (Vercel Web Analytics):</b> Sitemizi barındıran Vercel'in sayacıdır. Her sayfada çalışır ve çerez yazmaz.</li>
+        <li><b>Google Analytics:</b> Yalnız açılan pencerede "Kabul et"e basarsanız yüklenir. Hangi sayfaların ne kadar ziyaret edildiğini görmemize yarar. Reklam özellikleri kapalıdır.</li>
+        <li><b>Kabul etmezseniz</b> Google Analytics yüklenmez ve çerez yazmaz. Site aynı şekilde çalışır.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cerez-bolum">
+    <div class="wrap">
+      <h2>Google Analytics'in çerezleri</h2>
+      <div class="metin"><p>Kabul ederseniz Google Analytics bu siteye şu çerezleri yazar:</p></div>
+      <div class="cerez-tablo" style="margin-top:16px">
+        <div><code>_ga</code><span>Ziyaretçileri birbirinden ayırmak için.</span></div>
+        <div><code>_ga_…</code><span>Oturum bilgisini saklamak için. Adının sonu, sitemizin Google Analytics numarasıdır.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cerez-bolum">
+    <div class="wrap">
+      <h2>Seçiminizi değiştirmek</h2>
+      <div class="metin">
+        <p>Seçiminizi istediğiniz zaman her sayfanın en altındaki "Çerez tercihi" bağlantısıyla ya da aşağıdaki düğmeyle değiştirebilirsiniz. "Reddet"i seçerseniz Google Analytics'in bu sitede yazdığı çerezler silinir.</p>
+        <p>Seçiminiz çerezde değil, tarayıcınızın bu site için ayırdığı yerel depoda durur.</p>
+      </div>
+      <p class="cerez-durum" data-cerez-durum aria-live="polite"></p>
+      <button type="button" class="btn btn-ghost" data-cerez-tercih hidden>Seçimimi değiştir</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="img/logo-foot.jpg" alt="Meşhur Kurufasulyeci Hüseyin Amca'nın Yeri" loading="lazy" width="600" height="337">
+        <a class="brand" href="index.html" style="margin-bottom:12px">
+          <span>Hüseyin Amca'nın Yeri<small>Meşhur Kuru Fasulyeci · 1955</small></span>
+        </a>
+        <p>1955'ten beri Ortakent'te aynı lokanta: kuru fasulye, tas kebabı, ev turşusu. El emeği, göz nuru.</p>
+      </div>
+      <div class="foot">
+        <h4>Sayfalar</h4>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="kuru-fasulye.html">Kuru Fasulye</a></li>
+          <li><a href="tas-kebabi.html">Tas Kebabı</a></li>
+          <li><a href="ortakent-lokanta.html">Ortakent Lokanta</a></li>
+          <li><a href="bodrum-ev-yemekleri.html">Bodrum Ev Yemekleri</a></li>
+          <li><a href="ulasim.html">Ulaşım</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>İletişim</h4>
+        <ul>
+          <li>Müskebi Mahallesi, Cumhuriyet Caddesi No:110<br>Ortakent · Bodrum / Muğla</li>
+          <li><a href="tel:+905076502833">+90 507 650 28 33</a></li>
+          <li><a href="tel:+902523582129">0252 358 21 29</a></li>
+          <li><a href="https://wa.me/905076502833" target="_blank" rel="noopener">WhatsApp'tan yazın</a></li>
+          <li>Sabah 09.00'da açılır, yemekler bitince kapanır</li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Basında &amp; Yorumlar</h4>
+        <ul>
+          <li><a href="https://www.aa.com.tr/tr/insana-dair/kuru-fasulyeci-97-yasindaki-huseyin-amca-65-yildir-tezgahindan-ayrilamiyor/2999216" target="_blank" rel="noopener">Anadolu Ajansı</a></li>
+          <li><a href="https://www.gzt.com/video/jurnalist/97-yasindaki-kuru-fasulyeci-huseyin-usta-65-yildir-tezgahin-basindan-ayrilamiyor-2228469" target="_blank" rel="noopener">GZT Jurnalist</a></li>
+          <li><a href="https://www.bodrumgundem.com/2023/09/23/kuru-fasulyeci-97-yasindaki-huseyin-amca-65-yildir-tezgahindan-ayrilamiyor/" target="_blank" rel="noopener">Bodrum Gündem</a></li>
+          <li><a href="https://restaurantguru.com/Meshur-Kurufasulyeci-HuseyIn-Amca-Ortakentyahsi-Belediyesi" target="_blank" rel="noopener">Restaurant Guru — Recommended 2026</a></li>
+          <li><a href="https://www.tripadvisor.com.tr/Restaurant_Review-g298662-d9999202-Reviews-Meshur_Kurufasulyeci_HuseyIn_Amca-Ortakent_Bodrum_District_Mugla_Province_Turkish.html" target="_blank" rel="noopener">Tripadvisor</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 Meşhur Kuru Fasulyeci Hüseyin Amca'nın Yeri · Tüm hakları saklıdır. · <a href="cerez.html" data-cerez-tercih style="color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px">Çerez tercihi</a></p>
+      <p><i>"El emeği, göz nuru."</i></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/905076502833?text=Merhaba%2C%20H%C3%BCseyin%20Amca%27n%C4%B1n%20Yeri%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener" aria-label="WhatsApp ile iletişime geç">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3 0 .2 0 .7-.1 1.2Z"/></svg>
+</a>
+
+<script>
+/* ---------- mobil menü ---------- */
+(function(){
+  const burger = document.querySelector('.burger');
+  const drawer = document.getElementById('mobilMenu');
+  const wide   = window.matchMedia('(min-width:621px)');
+
+  function setMenu(open){
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
+    drawer.classList.toggle('is-open', open);
+    document.body.classList.toggle('menu-open', open);
+  }
+  burger.addEventListener('click', () => setMenu(!drawer.classList.contains('is-open')));
+  drawer.addEventListener('click', e => { if(e.target.closest('a')) setMenu(false) });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape' && drawer.classList.contains('is-open')){ setMenu(false); burger.focus() }
+  });
+  wide.addEventListener('change', e => { if(e.matches) setMenu(false) });
+})();
+</script>
+</body>
+</html>
